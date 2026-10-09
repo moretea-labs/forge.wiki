@@ -1,6 +1,6 @@
 # Integrations
 
-Integrations extend Matea without changing the core repository-safety model. Each integration has its own authorization and readiness checks.
+Integrations extend Forge without changing the core repository-safety model. Each integration has its own authorization and readiness checks.
 
 ## ChatGPT MCP
 
@@ -14,16 +14,20 @@ Codex, Claude, and GitHub Copilot can implement bounded tasks when available. Ag
 
 GitHub operations cover issues, pull requests, checks, repository settings, Wiki synchronization, and releases. Remote writes remain explicit and should reference the exact local revision being published.
 
+## Computer, Desktop Operator, and official providers
+
+On macOS, the supported user interface to the native Desktop Operator is `forge computer setup|status|doctor|update`. The separately owned Browser capability covers browser session/DOM actions, while Desktop Operator provides native Computer operations. Forge Design, Personal Knowledge Assistant, and Figma Bridge use independently pinned official provider releases. Follow [Computer and Plugins](Computer-and-Plugins) to install, diagnose, and use them from ChatGPT.
+
 ## Browser and local system
 
 Browser and local-system plugins are optional controller capabilities. They use separate grants and do not turn repository access into unrestricted machine access.
 
-## Google Workspace and personal workflows
+## Google Workspace
 
-Gmail, Calendar, Contacts, and related assistant routines remain connector-specific. Credentials and personal data are not stored in repository source.
+Gmail, Calendar, Contacts, and other Workspace integrations remain connector-specific. Credentials and personal data are not stored in repository source.
 
 ## Apple tooling
 
 Simulator and App Store Connect workflows use dedicated capabilities and authorization. They are distinct from generic shell or repository execution.
 
-See the [documentation hub](https://github.com/moretea-labs/matea/blob/main/docs/README.md) for maintained integration guides.
+See the [documentation hub](https://github.com/moretea-labs/forge/blob/main/docs/README.md) for maintained integration guides.
